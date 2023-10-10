@@ -16,7 +16,7 @@
 - adding SSD increases the speed of the operating system
 ## Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
 - CPU (brain)
-- Motherboard (the layout of your veins)
+- Motherboard (the layout of your veins pumped by the heart) Communication means between all PC components and CPU(brain)
 - RAM (more RAM more Workspace), more RAM more room, Less RAM less room
 - Storage Drive (HDD and SSD) HDD body of someone who can lift heavy but doesn't run fast, SDD body that can't lift heavy but runs fast
 - Power Supply (Battery)
