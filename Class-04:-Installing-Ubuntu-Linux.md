@@ -10,4 +10,5 @@ It's important to know how  Ubuntu works and know the other types of software th
 - The graphica display belonging to GNOME  Desktop  Environment
 ## How do I install software from the command line?
 - using apt-get, you must download this in order to use the command line
-## 
+## Things I want to  know  more  about
+- why are we downloading version 22 instead of 23
