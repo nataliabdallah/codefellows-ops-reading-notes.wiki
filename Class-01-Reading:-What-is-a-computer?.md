@@ -1,7 +1,9 @@
 ## How is a hardware hack different than a software hack?
-- One is on software and the other  is on hardware
+- Hardware hack is the manipulation of the  physical parts of the device, 
+- Software hack does not require physical access to a device.
 ## What are the two ways for spies to alter a computer’s hardware?
-- more answers here...
+- interdiction (manipulating devices during the transit from manufacture to customer)
+- seeding changes from the very begining (understanding the product's design and manipulating the product at the factory, and passing the global logistics chain undected)
 ## Explain how the hack worked.
 - more answers here...
 ## How were investigators able to trace the chips back to the source?
