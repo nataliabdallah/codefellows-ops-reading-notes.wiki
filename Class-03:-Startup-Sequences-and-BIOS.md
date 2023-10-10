@@ -1,4 +1,6 @@
-[HowToGeek What is BIOS, Learn Computer Science - What is BIOS](https://www.learncomputerscienceonline.com/bios/): Only read down to the end of the CMOS section.
+[HowToGeek What is BIOS, Learn Computer Science - What is BIOS](https://www.learncomputerscienceonline.com/bios/): 
+
+BIOS is the most basic of the computer's processes and has tons of information at the start up of the computer we can learn about
 
 ## What is the BIOS?
 - Basic Input Output System - purpose is to locate and load the operating system into the main system memory, RAM (Random Access Memory) 
