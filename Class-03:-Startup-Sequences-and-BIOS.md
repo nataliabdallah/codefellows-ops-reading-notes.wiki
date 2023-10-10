@@ -4,16 +4,16 @@
 - Basic Input Output System - purpose is to locate and load the operating system into the main system memory, RAM (Random Access Memory) 
 - AkA the booting process
 ## Use analogies from your previous background to explain what happens during the booting process?
-- 1. CPU initiates booting process by sending first start-up BIOS
-- 2. BIOS initiates booting sequence
-- 3. Operating System completely loads into the main memory RAM
-- 4. booting process is complete
+1. CPU initiates booting process by sending first start-up BIOS
+2. BIOS initiates booting sequence
+3. Operating System completely loads into the main memory RAM
+4. booting process is complete
 ## What is the “Power On Self Test”?
 - BIOS performs self test to check:
--- CPU
--- RAM
--- Storage Drives
--- Graphics card
+- CPU
+- RAM
+- Storage Drives
+-  Graphics card
 - all function correctly
 ## What is the CMOS?
 - Complementary Metal Oxide Semiconductor
