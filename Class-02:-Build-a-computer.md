@@ -1,5 +1,7 @@
 [WikiHow - How to Build a PC](https://www.wikihow.com/Build-a-Computer): 
 
+As a Cybersecurity professional, it is important to check every angle, the enemy might exploit the company you are working to protect from cyber attacks. As Class 01 noted China's ability to hack into several companies through the hardware.
+
 ## Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
 - Gaming PCs (more core)
 - 6 cores for a regular home use PC
