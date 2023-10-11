@@ -1,4 +1,4 @@
-[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah)
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-02:-Build-a-computer) | [→](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-04:-Installing-Ubuntu-Linux)
 
 [HowToGeek What is BIOS, Learn Computer Science - What is BIOS](https://www.learncomputerscienceonline.com/bios/): 
 
