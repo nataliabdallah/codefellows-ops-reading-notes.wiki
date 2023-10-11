@@ -1,4 +1,4 @@
-[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←] | [→]
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-01-Reading:-What-is-a-computer%3F) | [→](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-03:-Startup-Sequences-and-BIOS)
 
 [WikiHow - How to Build a PC](https://www.wikihow.com/Build-a-Computer): 
 
