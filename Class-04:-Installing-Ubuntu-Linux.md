@@ -1,3 +1,5 @@
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah)
+
 [The Complete Beginner’s Guide to Ubuntu](https://web.archive.org/web/20220312030901/https://www.lifewire.com/beginners-guide-to-ubuntu-2205722)
 
 It's important to know how  Ubuntu works and know the other types of software that can create virtual PCs to find out what is best
