@@ -23,3 +23,5 @@ Case Study: [China’s Spy Chip](https://web.archive.org/web/20190330085155/http
 
 ## Things I want to know more about
 - how the hacking into a vehicle's electronics to control the car works
+
+[→](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-02:-Build-a-computer)
