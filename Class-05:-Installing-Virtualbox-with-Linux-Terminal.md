@@ -1,4 +1,4 @@
-[Linux command line for beginner](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview){:target="_blank"}: 
+[Linux command line for beginner](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
 
 Knowing how to Install Virtualbox gives you the freedom to have access to many Operating Systems you otherwise wouldn't be able to explore unless you can pay for it. Linux is very beneficial to get familiar with because the possibilities are unlimited due to it being open source
 
