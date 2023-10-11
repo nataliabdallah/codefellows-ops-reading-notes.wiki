@@ -16,7 +16,10 @@ Fascinating history: What one home router can do - [The WRT54GL](https://arstech
 ## Who suggested to name it a “router”?
 - Bill Gates, while he was just walking around and came by the booth at the exhibit
 ## What happened when Cisco replaced the Linux-based firmware with the VxWorks platform?
-- 
+- It made it very difficult to flash with open source firmware and customers were not happy, so  Linksys reissued a previous version of the WRT54G new name back to Linux being open source
 ## Why doesn’t the WRT54GL model need to be modified to abide by the new FCC rules?
-
+- FCC regulations apply only to the 5GHz band, so the WRT54GL didn't need to be modified. 
 ## Does the WRT54GL model still get updates from Linksys?
+- yes, and they provide a 1 year warranty.
+## What I want to know more about
+- Start learning what CompTIA is all about
