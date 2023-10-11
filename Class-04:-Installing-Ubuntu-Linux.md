@@ -1,4 +1,5 @@
-[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah)
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-03:-Startup-Sequences-and-BIOS) | [→](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-05:-Installing-Virtualbox-with-Linux-Terminal)
+
 
 [The Complete Beginner’s Guide to Ubuntu](https://web.archive.org/web/20220312030901/https://www.lifewire.com/beginners-guide-to-ubuntu-2205722)
 
