@@ -1,3 +1,5 @@
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah)
+
 Case Study: [China’s Spy Chip](https://web.archive.org/web/20190330085155/https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies)
 ## How is a hardware hack different than a software hack?
 - Hardware hack is the manipulation of the  physical parts of the device, 
