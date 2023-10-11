@@ -1,3 +1,5 @@
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah)
+
 [HowToGeek What is BIOS, Learn Computer Science - What is BIOS](https://www.learncomputerscienceonline.com/bios/): 
 
 BIOS is the most basic of the computer's processes and has tons of information at the start up of the computer we can learn about
