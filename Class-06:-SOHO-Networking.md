@@ -3,6 +3,8 @@
 Reading
 Fascinating history: What one home router can do - [The WRT54GL](https://arstechnica.com/information-technology/2016/07/the-wrt54gl-a-54mbps-router-from-2005-still-makes-millions-for-linksys/)
 
+Knowing about Routers, 5GHz, open source, and why this particular router hasn't upgraded has to do with the FCC Regulations and Linux being known for being Open Source
+
 ## What makes the Linksys WRT54GL famous?
 - it's longevity of good quality product that can last long and never break, the userability of it delivers what people want most in a product. And best of
 ## Given it’s age, why do people continue to buy the Linksys WRT54GL?
