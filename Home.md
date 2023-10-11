@@ -1,4 +1,4 @@
-Go back to [README.md](https://github.com/nataliabdallah/102-reading-notes#readme)
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) [README.md](https://github.com/nataliabdallah/102-reading-notes#readme)
 
 
 # 102-Reading-Notes
