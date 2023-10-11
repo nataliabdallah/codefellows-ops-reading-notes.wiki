@@ -1,5 +1,7 @@
 [Linux command line for beginner](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview){:target="_blank"}: 
 
+Knowing how to Install Virtualbox gives you the freedom to have access to many Operating Systems you otherwise wouldn't be able to explore unless you can pay for it. Linux is very beneficial to get familiar with because the possibilities are unlimited due to it being open source
+
 ## Explain the terms "shell", "terminal", "cli", and "command prompt". Why are these still used today, when we have graphical interfaces?
 - Shell is the program that wraps all users commands into one communicable space to interact and send between different directories(created in the 70's) wrapped up (cd- lists contents)(ls- rename)(mv- move files)
 - terminal is the app interface where you can text and recieve text in response, it is not visually intuitive but works faster preferred by developers (terminal is used on Mac and Linux)
@@ -11,4 +13,5 @@
 - '/' - this is the root directory , from there everything esle branches out like the root of a tree. using a   ~(tilde) starts you from a home directory
 ## Explain what Linux is, using anything except English.
 - Linux is one of many operating systems, like MAC and Windows, but it differs in that it is open source and free for all
-## 
+## Things I want to know more about
+- I want to explore Ubuntu and get familiar with it
