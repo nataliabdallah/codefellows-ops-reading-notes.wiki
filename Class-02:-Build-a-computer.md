@@ -1,3 +1,5 @@
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah)
+
 [WikiHow - How to Build a PC](https://www.wikihow.com/Build-a-Computer): 
 
 As a Cybersecurity professional, it is important to check every angle, the enemy might exploit the company you are working to protect from cyber attacks. As Class 01 noted China's ability to hack into several companies through the hardware.
