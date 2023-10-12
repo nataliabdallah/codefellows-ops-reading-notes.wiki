@@ -1,5 +1,7 @@
 
 
+https://github.com/nataliabdallah/102-reading-notes/wiki/Class-07:-Network-Connectivity
+
 [What is an ISO file?](https://www.lifewire.com/iso-file-2625923)
 
 ## What is an ISO File?
