@@ -15,3 +15,4 @@ Link to my Github Portfolio: **[Nathalie Abdallah](https://github.com/nataliabda
 4. [Class 4](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-04:-Installing-Ubuntu-Linux)
 5. [Class 5](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-05:-Installing-Virtualbox-with-Linux-Terminal)
 6. [Class 6](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-06:-SOHO-Networking)
+7. [Class 7](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-07:-Network-Connectivity)
