@@ -1,4 +1,4 @@
-[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-06:-SOHO-Networking) | →
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-06:-SOHO-Networking) | [→](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-08:-Virtualization-of-Windows)
 
 [SSH Protocol](https://www.ssh.com/ssh/protocol/)
 
