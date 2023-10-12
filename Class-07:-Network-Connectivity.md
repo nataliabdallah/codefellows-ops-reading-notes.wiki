@@ -7,8 +7,11 @@
 Corporate Networks use it for: 
 
 — providing secure access for users and automated processes
+
 — interactive and automated file transfers
+
 — issuing remote commands
+
 — managing network infrastructure and 
 other mission-critical system components.
 ## How does the SSH protocol work?
