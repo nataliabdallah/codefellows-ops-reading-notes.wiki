@@ -29,5 +29,7 @@ other mission-critical system components.
 - an application on windows to connect to a remote Windows PC or server over the internet or on a local network 
 ## What is RDP?
 - Stands for Remote Desktop Protocol, it is Window's application for remote desktop capabilities, you can also connect remotely using other applications,  this one is just built in Windows Software.
+## What is the RDP Port number?
+- RDP port (port 3389) is well known and regularly scanned for exploits, but it is risky to use and requires that you make sure you connection is secure, Gateway is not provided for  personal PC's, but there are some solutions to this problem listed here: [What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
 ## Thing I want to Learn
 - How to connect my 2 computers on the same network without using the TP LINK router
