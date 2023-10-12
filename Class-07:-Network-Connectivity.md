@@ -15,12 +15,19 @@ Corporate Networks use it for:
 — managing network infrastructure and 
 other mission-critical system components.
 ## How does the SSH protocol work?
-- 
+- contact the ssh server
+- ssh server send public key
+- secure channel is opened
+- user can login to the server operating system
 ## How is the data kept safe when transmitted between the SSH client and server?
+-  a cryptographic key pair - public key and private key - and make the public key on a server to [authorize access](https://www.ssh.com/ssh/authorized_keys/) and grant anyone who has a copy of the private key access to the server. The keys used for authentication are called [SSH keys](https://www.ssh.com/ssh/key/). Public key authentication is also used with smartcards, such as the CAC and PIV cards used by US government. as read on [SSH Protocol](https://www.ssh.com/ssh/protocol/)
 ## What is SFTP?
-
-
+- the most popular file transer protocol also used by SSH
 [What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/){:target="_blank"}
 
 ## What is Windows Remote Desktop Connection?
+- an application on windows to connect to a remote Windows PC or server over the internet or on a local network 
 ## What is RDP?
+- Stands for Remote Desktop Protocol, it is Window's application for remote desktop capabilities, you can also connect remotely using other applications,  this one is just built in Windows Software.
+## Thing I want to Learn
+- How to connect my 2 computers on the same network without using the TP LINK router
