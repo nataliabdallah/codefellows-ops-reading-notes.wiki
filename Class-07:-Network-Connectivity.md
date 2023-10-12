@@ -1,4 +1,4 @@
-[SSH Protocol](https://www.ssh.com/ssh/protocol/){:target="_blank"}
+[SSH Protocol](https://www.ssh.com/ssh/protocol/)
 
 
 ## What is the Secure Shell (SSH) Protocol?
