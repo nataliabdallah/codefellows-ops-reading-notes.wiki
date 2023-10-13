@@ -1,4 +1,4 @@
-[102 OPS](https://github.com/codefellows/seattle-ops-102d10) | [Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-07:-Network-Connectivity) | →
+[102 OPS](https://github.com/codefellows/seattle-ops-102d10) | [Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-07:-Network-Connectivity) | [→](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-09:-Command-Line-Interface)
 
 [What is an ISO file?](https://www.lifewire.com/iso-file-2625923)
 
