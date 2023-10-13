@@ -12,4 +12,6 @@
 ## What is Windows Power Shell?
 - Windows Powershell is a little more complex application than the simple command prompt. You can interact with the files, instead of only by text, and uses a number system in that file
 ## What is Windows Terminal?
-- 
+- It is the latest application used on Windows 11 and available for download on Windows 10. Everything that can be done on Command Prompt and Powershell can be done in this one application, as well as many new features available, like opening multiple windows in the terminal
+## What I want to learn
+-  How to transfer files between client and server just using terminal
