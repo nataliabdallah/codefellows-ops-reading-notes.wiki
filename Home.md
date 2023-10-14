@@ -17,3 +17,4 @@ Link to my Github Portfolio: **[Nathalie Abdallah](https://github.com/nataliabda
 6. [Class 6](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-06:-SOHO-Networking)
 7. [Class 7](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-07:-Network-Connectivity)
 8. [Class 8](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-08:-Virtualization-of-Windows)
+9. [Class 9](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-09:-Command-Line-Interface)
