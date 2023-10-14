@@ -13,6 +13,7 @@ The LTS version only updates only for security and bug fixes but remains the sam
 [What is the Ubuntu GNOME Shell?](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-04:-Installing-Ubuntu-Linux#what-is-the-ubuntu-gnome-shell)
 
 The graphica display belonging to GNOME Desktop Environment
+
 [How do I install software from the command line?](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-04:-Installing-Ubuntu-Linux#how-do-i-install-software-from-the-command-line)
 
 using apt-get, you must download this in order to use the command line
