@@ -12,7 +12,7 @@ Link to my Github Portfolio: **[Nathalie Abdallah](https://github.com/nataliabda
 1. [Class 1](https://github.com/nataliabdallah/102-reading-notes/wiki/102-Class-01-Reading:-What-is-a-computer%3F)
 2. [Class 2](https://github.com/nataliabdallah/102-reading-notes/wiki/102-Class-02:-Build-a-computer)
 3. [Class 3](https://github.com/nataliabdallah/102-reading-notes/wiki/102-Class-03:-Startup-Sequences-and-BIOS)
-4. [Class 4](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-04:-Installing-Ubuntu-Linux)
+4. [Class 4](https://github.com/nataliabdallah/102-reading-notes/wiki/102-Class-04:-Installing-Ubuntu-Linux)
 5. [Class 5](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-05:-Installing-Virtualbox-with-Linux-Terminal)
 6. [Class 6](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-06:-SOHO-Networking)
 7. [Class 7](https://github.com/nataliabdallah/102-reading-notes/wiki/Class-07:-Network-Connectivity)
