@@ -1,3 +1,5 @@
+[102 OPS](https://github.com/codefellows/seattle-ops-102d10) | [Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/102-Class-09:-Command-Line-Interface) | →
+
 [How to Use System Restore](https://www.lifewire.com/how-to-use-system-restore-in-windows-2626131){:target="_blank"}
 
 ##  What is the purpose of the Windows System Restore tool?
