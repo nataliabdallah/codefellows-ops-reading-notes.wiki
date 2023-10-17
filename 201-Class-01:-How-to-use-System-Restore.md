@@ -5,5 +5,6 @@
 ## How long does it usually take to use the System Restore tool in Windows?
 - to create a restore point takes less than a minute, but to restore to that point can take about 5 to15 minutes
 ## How do you start a System Restore from the command prompt?
-- 
+- Open Command Prompt, type in: "rstrui.exe" and hit enter, then follow the on screen instructions
 ## What options are available if System Restore did not fix the problem?
+- You can undo system restore
