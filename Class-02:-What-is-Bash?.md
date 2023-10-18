@@ -1,4 +1,5 @@
 [Reading](https://github.com/codefellows/seattle-ops-201d9/blob/main/class-02/DISCUSSION.md#reading)
+
 [What is Bash?](https://opensource.com/resources/what-bash)
 
 ## What is the primary function of a shell in a computer's operating system?
