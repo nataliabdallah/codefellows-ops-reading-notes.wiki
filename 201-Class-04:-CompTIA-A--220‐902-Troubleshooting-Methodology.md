@@ -20,6 +20,6 @@
 
 Document Findings
 
-8. Make note of the problem, write a easy to read step by step process, even make a video for mom to follow if mom forgets this process and was trying to follow along but goes about life forgetting to do this and continues to have all her pictures on the iphone.(the documentation and video will help her to this herself instead of asking me for help)
+8. Make note of the problem, write a easy to read step by step process, even make a video for mom to follow if mom forgets this process and was trying to follow along but goes about life forgetting to do this and continues to have all her pictures on the iphone.(the documentation and video will help her to do this herself instead of asking me for help)
 ## Things I want to Learn
 - How to create an app for fun
