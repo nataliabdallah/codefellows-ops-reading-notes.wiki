@@ -1,4 +1,7 @@
-[CompTIA A+ 220-902 Troubleshooting Methodology](https://www.professormesser.com/free-a-plus-training/220-902/how-to-troubleshoot/){:target="_blank"}
+[102 OPS](https://github.com/codefellows/seattle-ops-102d10) | [Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/201-Class-03:-Introduction-to-Help-Desk-Support-Roles) | →
+
+
+[CompTIA A+ 220-902 Troubleshooting Methodology](https://www.professormesser.com/free-a-plus-training/220-902/how-to-troubleshoot/)
 
 ## What should you do if multiple issues are happening simultaneously during troubleshooting?
 - Break them up into individual problems and go through the troubleshooting process individually
