@@ -10,3 +10,5 @@
 - Open Command Prompt, type in: "rstrui.exe" and hit enter, then follow the on screen instructions
 ## What options are available if System Restore did not fix the problem?
 - You can undo system restore
+## Things I want to know more about
+- How to use AWS terminals from Windows 10, VS Code, Git, and how to keep track of all this
