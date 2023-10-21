@@ -15,14 +15,14 @@
 ## Think about a technological device particularly popular in your culture or community. Imagine a scenario where issues arise: how would you apply CompTIA A+ troubleshooting methodology to help, while considering the end-user's cultural background?
 1. Identify the problem: my mom is having with her iphone processing slowly and sometimes blacking out. 
 2. Establish a Theory: my mom's storage is full 
-3. Test the Theory: Save my mom's pictures and videos onto another device, or show her how to use a cloud storage and then delete them from her iphone 
-4. Evaluate Results: Is it working?: After freeing up space, does it fix the problem? yes 
-5. Establish a plan of Action/ Implement the plan: Continue to have mom delete files from the iphone. 
-6. Verify Full System Functionality: Once all files have been deleted, check iphone for full functionality
-7. Preventive Measure: Have mom check her storage and transfer files and delete them from her device periodically. 
+3. Test the Theory/Evaluate Results: Save my mom's pictures and videos onto another device, or show her how to use a cloud storage and then delete them from her iphone 
+ Is it working?: After freeing up space, does it fix the problem? yes 
+4. Establish a plan of Action/ Implement the plan: Continue to have mom delete files from the iphone. 
+5. Verify Full System Functionality/Preventive Measures: Once all files have been deleted, check iphone for full functionality
+ Have mom check her storage and transfer files and delete them from her device periodically. 
 
-Document Findings
+6. Document Findings
 
-8. Make note of the problem, write a easy to read step by step process, even make a video for mom to follow if mom forgets this process and was trying to follow along but goes about life forgetting to do this and continues to have all her pictures on the iphone.(the documentation and video will help her to do this herself instead of asking me for help)
+Make note of the problem, write a easy to read step by step process, even make a video for mom to follow if mom forgets this process and was trying to follow along but goes about life forgetting to do this and continues to have all her pictures on the iphone.(the documentation and video will help her to do this herself instead of asking me for help)
 ## Things I want to Learn
 - How to create an app for fun
