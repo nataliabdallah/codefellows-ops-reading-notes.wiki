@@ -12,8 +12,7 @@ echo $0
 bash
 ## What makes Bash scripting powerful and why is it considered scriptable?
 - Instead of downloading applications and using time comsuming interfaces to do tasks, like croping a photo, playing music, changing the music file type, etc, you can used bash to do all that and more.
-## Bash scripting allows for customization, automation, and efficiency. Discuss methods or practices from your previous work experience or cultural 
-background that aim to achieve similar goals in daily tasks.
+## Bash scripting allows for customization, automation, and efficiency. Discuss methods or practices from your previous work experience or cultural background that aim to achieve similar goals in daily tasks.
 - Daily tasks, such as converting music files and uploading them to be editable would take much less time using bash, or saving files under specific indicators instead of manually going through every file would cut out the time by more and 1/2. 
 ## Things I want to know more about 
 - Bash Commands that can save me time from performing automation jobs.
