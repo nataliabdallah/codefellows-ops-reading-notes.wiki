@@ -1,3 +1,5 @@
+[102 OPS](https://github.com/codefellows/seattle-ops-102d10) | [Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/201-Class-05:-Windows-Command-Line-Tools) | →
+
 [Windows Defender Security Center](https://www.thewindowsclub.com/windows-defender-security-center)
 
 # What are the five main sections included in the Windows Defender Security Center, and what functionalities do they offer?
