@@ -1,4 +1,4 @@
-[102 OPS](https://github.com/codefellows/seattle-ops-102d10) | [Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/201-Class-05:-Windows-Command-Line-Tools) | →
+[102 OPS](https://github.com/codefellows/seattle-ops-102d10) | [Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/201-Class-05:-Windows-Command-Line-Tools) | [→](https://github.com/nataliabdallah/102-reading-notes/wiki/201-Class-06:-Windows-Defender-Security-Center)
 
 [Windows Defender Security Center](https://www.thewindowsclub.com/windows-defender-security-center)
 
