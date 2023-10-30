@@ -14,3 +14,5 @@
 - I want to re- install my Windows 10 PC because there is a faulty Operating Systemn I recieved from the manufacturer. I am planning to create a partition with the command box, and also back up my files, and try to create a start up USB.
 ## Thing I want to know more about
 - What's the difference between the OS file stored in the hard drive from a company illegally distributing Windows 10, and one that has the rights to it
+
+https://www.eicar.org/download-anti-malware-testfile/
