@@ -33,7 +33,7 @@ Windows Supported | Linux Supported | Hyper-V Supported | VMWare Supported | AWS
 # How can PowerShell’s automation capabilities improve efficiency and reduce manual errors?
 - You can press a single button to type out what you are going to type. The automation glosses over what it picks up as unintentional mistakes
 # Think about a situation where you might use PowerShell in your everyday life or job. How could PowerShell help you accomplish a specific task or solve a problem?
-- Powershell can get my Windows to function better than what its functioning at the moment due to all the fluff that came with it
+- Powershell can get my Windows to function better than what its functioning at the moment due to all the fluff that came with it and my lack knowledge of how to utilize PowerShell.
 
 # Videos
 [What is a Powershell attack?](https://www.youtube.com/watch?v=fe5Mbszdu9M)
