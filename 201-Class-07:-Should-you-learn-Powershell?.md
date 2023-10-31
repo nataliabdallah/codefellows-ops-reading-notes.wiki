@@ -1,10 +1,10 @@
 [Should You Learn Powershell?](https://techthoughts.info/ps1-should-you-learn-powershell/)
 
-Automation – you’ll be faster
-Accuracy – reduce mistakes
-Versatility – learning once enhances you everywhere
-Community – PowerShell has one of the most connected and welcoming communities in tech. Plugging into it will only help you become a better admin/engineer
-Relevant – PowerShell continues to grow and be adopted. If you’re not learning it, you won’t remain competitive in the job market
+# Automation – you’ll be faster
+# Accuracy – reduce mistakes
+# Versatility – learning once enhances you everywhere
+# Community – PowerShell has one of the most connected and welcoming communities in tech. Plugging into it will only help you become a better admin/engineer
+# Relevant – PowerShell continues to grow and be adopted. If you’re not learning it, you won’t remain competitive in the job market
 
 [Who needs malware? IBM says most hackers just Powershell through boxes now, leaving little in the way of footprints](https://www.theregister.com/2019/02/26/malware_ibm_powershell/)
 
