@@ -7,6 +7,18 @@
 # In what scenarios or environments can you use PowerShell? Name some major platforms where PowerShell is supported.
 - I had to use PowerShell in order to modify my background images and get snippet to save screenshots to my computer
 - Platforms that support PowerShell: 
+- <html>
+<body>
+<!--StartFragment-->
+
+Windows | Linux | Hyper-V | VMWare | AWS | Azure | Oracle
+-- | -- | -- | -- | -- | -- | --
+  |   |   |   |   |   |  
+Windows Supported | Linux Supported | Hyper-V Supported | VMWare Supported | AWS Supported | Azure Supported | Oracle Supported
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
 # List at least three reasons why learning PowerShell could be beneficial for your career and environment.
 - Many people use Windows
 - The majority of today's issues with Windows has to do with the activation of Windows and many don't like the idea of paying every time for it when you get a new PC or Laptop, therefore people have to go around this problem by using PowerSHell
@@ -24,4 +36,6 @@
 
 [Microsoft Documentation: Getting Started with PowerShell](https://docs.microsoft.com/en-us/powershell/scripting/learn/ps101/01-getting-started?view=powershell-7)
 
-[Quick Reference - Powershell Variables and Operators](https://ss64.com/ps/syntax-variables.html)
+[Quick Reference - Powershell Variables and Operators](https://ss64.com/ps/syntax-variables.html)Windows	Linux	Hyper-V	VMWare	AWS	Azure	Oracle
+Windows Icon Logo	Linux Icon Logo	Microsoft Hyper-V Icon Logo	VMware Icon Logo	AWS Icon Logo	Azure Icon Logo	Oracle Cloud Logo
+[Windows Supported](https://docs.microsoft.com/powershell/scripting/install/powershell-support-lifecycle?view=powershell-7.2#windows)	[Linux Supported](https://docs.microsoft.com/powershell/scripting/install/installing-powershell-on-linux?view=powershell-7.2)	[Hyper-V Supported](https://docs.microsoft.com/powershell/module/hyper-v)	[VMWare Supported](https://developer.vmware.com/web/tool/12.6.0/vmware-powercli)	[AWS Supported](https://docs.aws.amazon.com/powershell/index.html)	[Azure Supported](https://docs.microsoft.com/powershell/azure)	[Oracle Supported](https://docs.oracle.com/iaas/Content/API/SDKDocs/powershell.htm)
