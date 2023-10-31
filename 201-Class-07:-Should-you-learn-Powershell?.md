@@ -19,6 +19,7 @@ Windows Supported | Linux Supported | Hyper-V Supported | VMWare Supported | AWS
 <br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
+
 # List at least three reasons why learning PowerShell could be beneficial for your career and environment.
 - Many people use Windows
 - The majority of today's issues with Windows has to do with the activation of Windows and many don't like the idea of paying every time for it when you get a new PC or Laptop, therefore people have to go around this problem by using PowerSHell
