@@ -2,15 +2,24 @@
 
 [Who needs malware? IBM says most hackers just Powershell through boxes now, leaving little in the way of footprints](https://www.theregister.com/2019/02/26/malware_ibm_powershell/)
 
-What is the difference between Bash and PowerShell?
-In what scenarios or environments can you use PowerShell? Name some major platforms where PowerShell is supported.
-List at least three reasons why learning PowerShell could be beneficial for your career and environment.
-How can PowerShell’s automation capabilities improve efficiency and reduce manual errors?
-Think about a situation where you might use PowerShell in your everyday life or job. How could PowerShell help you accomplish a specific task or solve a problem?
-Videos
+# What is the difference between Bash and PowerShell?
+- Bash is for Linux and PowerShell is for Windows
+# In what scenarios or environments can you use PowerShell? Name some major platforms where PowerShell is supported.
+- I had to use PowerShell in order to modify my background images and get snippet to save screenshots to my computer
+- Platforms that support PowerShell: 
+# List at least three reasons why learning PowerShell could be beneficial for your career and environment.
+- Many people use Windows
+- The majority of today's issues with Windows has to do with the activation of Windows and many don't like the idea of paying every time for it when you get a new PC or Laptop, therefore people have to go around this problem by using PowerSHell
+- Any interface that interacts with the Operating System with just commands is very beneficial because you can solve almost any problem you otherwise would be lost looking for the apps on an OS these days
+# How can PowerShell’s automation capabilities improve efficiency and reduce manual errors?
+- You can press a single button to type out what you are going to type. The automation glosses over what it picks up as unintentional mistakes
+# Think about a situation where you might use PowerShell in your everyday life or job. How could PowerShell help you accomplish a specific task or solve a problem?
+- Powershell can get my Windows to function better than what its functioning at the moment due to all the fluff that came with it
+
+# Videos
 [What is a Powershell attack?](https://www.youtube.com/watch?v=fe5Mbszdu9M)
 
-Bookmark and Review
+# Bookmark and Review
 [Microsoft Documentation: What is PowerShell?](https://docs.microsoft.com/en-us/powershell/scripting/overview?view=powershell-7)
 
 [Microsoft Documentation: Getting Started with PowerShell](https://docs.microsoft.com/en-us/powershell/scripting/learn/ps101/01-getting-started?view=powershell-7)
