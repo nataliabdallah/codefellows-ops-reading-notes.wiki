@@ -9,7 +9,7 @@
 [Who needs malware? IBM says most hackers just Powershell through boxes now, leaving little in the way of footprints](https://www.theregister.com/2019/02/26/malware_ibm_powershell/)
 
 # What is the difference between Bash and PowerShell?
-- Bash is for Linux and PowerShell is for Windows
+- Bash is for Linux (string) and PowerShell is for Windows (object)
 # In what scenarios or environments can you use PowerShell? Name some major platforms where PowerShell is supported.
 - I had to use PowerShell in order to modify my background images and get snippet to save screenshots to my computer
 - Platforms that support PowerShell: 
