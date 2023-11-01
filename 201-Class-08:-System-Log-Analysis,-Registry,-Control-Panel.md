@@ -1,3 +1,5 @@
+[102 OPS](https://github.com/codefellows/seattle-ops-102d10) | [Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/201-Class-05:-Windows-Command-Line-Tools) | [→]()
+
 [Windows Registry Demystified](https://www.howtogeek.com/370022/windows-registry-demystified-what-you-can-do-with-it/)
 
 # What is the Windows Registry, and what does it store?
