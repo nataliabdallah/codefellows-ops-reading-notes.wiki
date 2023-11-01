@@ -5,8 +5,8 @@
 # What is the Windows Registry, and what does it store?
 - A database that stores configuration settings for Windows that can be tweaked with to enable hidden features
 # What are the two types of registry settings stored for each Windows user account?
-- C:\Windows\System32\Config\
-- C:\Windows\Users\Name
+- System-wide Registry: C:\Windows\System32\Config\
+- NTUSER.dat: C:\Windows\Users\Name
 # What are “registry hacks” and why might someone want to use them?
 - registry hacks are tips and tricks to change the numbers and keys on the registry to be able to tweak your OS especially if your Windows is not activated
 # What are some common tasks you can perform by editing the Windows Registry?
