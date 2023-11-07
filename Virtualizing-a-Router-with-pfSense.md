@@ -13,6 +13,6 @@
 3. In the "Backup & Restore" page, you can perform various backup and restore operations. To set up automatic configuration backups, you can configure the "Automated Backups" section, specifying backup options and remote storage settings.
 # Reflect on the importance of cultural awareness in the field of network security and administration. How might cultural differences influence decision-making and problem-solving when dealing with virtual routers and firewalls, like pfSense, in a global context?
 - One Culture will have different boundaries and policies regarding security practices to another. You need to be aware of what could be considered offensive to the public.
-Links
+# Links
 https://chat.openai.com/c/25bdac4e-f7ac-4de7-81c3-9a17ad87c277
 
