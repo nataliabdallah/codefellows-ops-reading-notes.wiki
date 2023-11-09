@@ -1,3 +1,5 @@
+[102 OPS](https://github.com/codefellows/seattle-ops-102d10) | [Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/201-Class-10:-Imaging-Backup-and-Recovery) | [→](https://github.com/nataliabdallah/102-reading-notes/wiki/201-Class-12:-Virtualizing-a-Router-with-pfSense)
+
 [SolarwindsMSP: SSD Data Recovery Best Practices](https://www.solarwindsmsp.com/blog/ssd-data-recovery-best-practices)
 
 # What are some common indicators that an SSD may be failing?
