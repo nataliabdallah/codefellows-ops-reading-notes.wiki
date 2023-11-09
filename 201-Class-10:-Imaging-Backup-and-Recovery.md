@@ -1,3 +1,5 @@
+[102 OPS](https://github.com/codefellows/seattle-ops-102d10) | [Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/201-Class-09:--Workstation-Deployment-SOP) | [→](https://github.com/nataliabdallah/102-reading-notes/wiki/201-Class-11:-Data-Restoration,-Startup-Repair,-and-Secure-Disposal)
+
 [What is Backup and Disaster Recovery and Why Do You Need It?](https://www.ninjaone.com/blog/what-is-backup-and-disaster-recovery-and-why-do-you-need-it/)
 
 
