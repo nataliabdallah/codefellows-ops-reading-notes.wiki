@@ -35,6 +35,7 @@ RDP- TCP Port 3389
 Ping- No Port is assigned to a ping: Ping uses ICMP packets and ICMP does not use port numbers (but there is such a thing as a TCP Ping: where instead of a 3-way TCP Handshake, only the first 2 steps are performed, and the delay between is measured)
 <br>
 
-![qrcode_www google com](https://github.com/nataliabdallah/codefellows-ops-reading-notes/assets/143548087/73ef6b62-0056-428a-a06b-06a5025c0514)
+
+![qrcode_www google com](https://github.com/nataliabdallah/codefellows-ops-reading-notes/assets/143548087/8eb49006-4214-4854-b3ce-ee78f7e0d1e9)
 
 
