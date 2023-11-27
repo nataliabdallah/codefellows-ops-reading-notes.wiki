@@ -18,15 +18,17 @@ Meaning 1-3 is configured by a device that is used, for example starts with a ca
 # How can the OSI model be used in troubleshooting?
 When Troubleshooting, you must first run checks on the obvious, like is the computer plugged in and has power, which would be layer 1, and working your way up the layers to save time from overlooking something so simple.
 # [What Is Wireshark and How Is It Used?](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
-WireShark is a program ran on the internet like Github or Facebook, but it checks the code of anything you have the code for, it checks it for any funny business.
+WireShark is a program ran on the internet that can tap into the traffic between networks and computers.
 Feel free to stop at “How to Use Wireshark”
 
 # What is Wireshark?
-
+a go-to network packet capture tool used by IT Professionals.
 # What is a packet?
-
+A packet is the data, or what's behind the curtain of whatever you are sending on the internet etc. (it looks like code)
 # What 3 high-level things does Wireshark accomplish? How could these be used for nefarious purposes? For benevolent purposes?
-
+1. Packet Capture - Someone cannot tap into what is being sent to and from you in real-time
+2. Filtering - a person with mal intent can become faster at their objective by using filters instead of sifting through endless amounts of packets and data.
+3. Visualization - A person with nefarious intent can after applying filters to the packets that are the target, can look into them and see entire network streams. But it can't do everything, like decypher encrypted packets, or tell if an IP address is spoofed or not.
 # Videos
 [Understanding the OSI Model](https://www.professormesser.com/network-plus/n10-008/n10-008-video/understanding-the-osi-model-3/)
 [Data Communication](https://www.professormesser.com/network-plus/n10-008/n10-008-video/data-communication/)
