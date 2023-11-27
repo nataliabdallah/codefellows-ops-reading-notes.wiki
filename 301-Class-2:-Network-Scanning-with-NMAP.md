@@ -17,19 +17,19 @@ For Lecture & Lab
 [Common Ports](https://www.professormesser.com/network-plus/n10-008/n10-008-video/common-ports-n10-008/)
 
 # List and describe the ports used for the following:
-<brk>
+<br>
 Telnet
-<brk>
+<br>
 SSH
-<brk>
+<br>
 DNS
-<brk>
+<br>
 SMTP
-<brk>
+<br>
 HTTP
-<brk>
+<br>
 HTTPS
-<brk>
+<br>
 RDP
-<brk>
+<br>
 Ping
