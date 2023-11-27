@@ -4,9 +4,21 @@ Reading
 For Lecture & Lab
 # [What is a Port Scanner and How Does it Work?](https://www.varonis.com/blog/port-scanning-techniques/)
 
+A program that checks network ports to see if they are
+1. open
+2. closed
+3. or filtered
+
 # What is a port? Describe it with an analogy that would help a family member understand.
 
+A port is just as the name states, like when you have all the ports in a country by the bodies of water for example that surround America. These ports are where ships come in to deliver cargo and pick up cargo to be shipped to the ports of other countries. It is an access point that allows to go into a determined group that is somewhat closed off.
+![modern-isometric-icon-or-infographic-element-representing-low-poly-cargo-port-with-cranes-loading-containers-on-the-container-ship-trucks-forklifts-vector](https://github.com/nataliabdallah/codefellows-ops-reading-notes/assets/143548087/9631cddb-c5e3-4daf-9e52-2da3d3ee18c5)
+
+
+
 # What does a port scanner send to a port to check the current status?
+
+
 
 # When a port scanner sends a request to connect, what are the three possible responses? Describe them.
 
