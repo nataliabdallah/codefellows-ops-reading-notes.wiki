@@ -1,6 +1,7 @@
 [Layers of OSI Model](https://www.geeksforgeeks.org/layers-of-osi-model/)
 
 # What does “OSI” stand for?
+![image](https://github.com/nataliabdallah/codefellows-ops-reading-notes/assets/143548087/ad4b646e-6fb2-42fd-8246-b059cacee0e2)
 
 # List the 7 layers of the OSI model and what each one is responsible for.
 
