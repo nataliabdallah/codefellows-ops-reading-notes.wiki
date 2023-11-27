@@ -13,9 +13,10 @@ For Lecture & Lab
 # What is the difference between TCP and UDP?
 
 <brk>
+
 [Common Ports](https://www.professormesser.com/network-plus/n10-008/n10-008-video/common-ports-n10-008/)
 
-#List and describe the ports used for the following:
+# List and describe the ports used for the following:
 <brk>
 Telnet
 <brk>
