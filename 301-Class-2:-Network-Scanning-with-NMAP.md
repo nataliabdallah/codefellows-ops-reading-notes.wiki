@@ -18,18 +18,20 @@ For Lecture & Lab
 
 # List and describe the ports used for the following:
 <br>
-Telnet
+Telnet - TCP Port 23
 <br>
-SSH- 20
+SSH - TCP Port 22
 <br>
-DNS
+DNS - TCP Port 53
 <br>
-SMTP
+SMTP - TCP Port 25 / Encrypted form of SMTP uses TLS: TCP Port 587
 <br>
-HTTP- 80
+HTTP- TCP Port 80
 <br>
-HTTPS- 
+HTTPS- TCP Port 443
 <br>
-RDP- 
+RDP- TCP Port 3389
 <br>
-Ping- 
+Ping- No Port is assigned to a ping: Ping uses ICMP packets and ICMP does not use port numbers (but there is such a thing as a TCP Ping: where instead of a 3-way TCP Handshake, only the first 2 steps are performed, and the delay between is measured)
+![image](https://github.com/nataliabdallah/codefellows-ops-reading-notes/assets/143548087/d1ccd732-a807-4d40-88b3-9224df3681cf)
+
