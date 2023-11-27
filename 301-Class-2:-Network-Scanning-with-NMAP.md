@@ -20,16 +20,16 @@ For Lecture & Lab
 <br>
 Telnet
 <br>
-SSH
+SSH- 20
 <br>
 DNS
 <br>
 SMTP
 <br>
-HTTP
+HTTP- 80
 <br>
-HTTPS
+HTTPS- 
 <br>
-RDP
+RDP- 
 <br>
-Ping
+Ping- 
