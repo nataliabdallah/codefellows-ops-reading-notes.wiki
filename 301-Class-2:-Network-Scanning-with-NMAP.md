@@ -24,11 +24,11 @@ of the three possible port scanning responses
 2. Closed
 3. filtered/dropped/blocked
 <br>
-Port Scanning Techniques: (Used by hackers);
-1. Ping Scan - ICMP packets are sent and wait for response;
-2. TCP Half Open - also called: syn scan - a fast scan that requests an Acknowledgment packet from the receiver (the flirt);
-3. TCP Connect - Completes the process TCP Half Open started (full circle);
-4. UDP - Slower than TCP scan, used to send payload to the receiver (DNS Request), (the sweet talker);
+Port Scanning Techniques: (Used by hackers)<br>
+1. Ping Scan - ICMP packets are sent and wait for response<br>
+2. TCP Half Open - also called: syn scan - a fast scan that requests an Acknowledgment packet from the receiver (the flirt)<br>
+3. TCP Connect - Completes the process TCP Half Open started (full circle)<br>
+4. UDP - Slower than TCP scan, used to send payload to the receiver (DNS Request), (the sweet talker)<br>
 5. Stealth Scanning - Quiet and not obvious, (the peeping tom)
 
 # What is the difference between TCP and UDP?
