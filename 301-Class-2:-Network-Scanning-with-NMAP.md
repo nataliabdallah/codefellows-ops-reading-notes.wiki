@@ -43,8 +43,7 @@ Also: UDP scans are slower
 
 # List and describe the ports used for the following:
 <br>
-<p style="color:green;">Telnet.</p>
- - TCP Port 23 - allows you to connect to a device remotely, but you can see passwords being inputted through this port so it's not used
+<p style="color:red;">Telnet.</p>  - TCP Port 23 - allows you to connect to a device remotely, but you can see passwords being inputted through this port so it's not used
 <br>
 SSH - TCP Port 22 - a more secure way to access a device remotely because it is encrypted- ssh stands fore "Secure Shell"
 <br>
