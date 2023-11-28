@@ -17,11 +17,25 @@ A port is just as the name states, like when you have all the ports in a country
 # What does a port scanner send to a port to check the current status?
 
 It sends a request to connect to a port either TCP or UDP, and it records the response.
-three possible port scanning responses
+of the three possible port scanning responses
 
 # When a port scanner sends a request to connect, what are the three possible responses? Describe them.
+1. Open
+2. Closed
+3. filtered/dropped/blocked
+<br>
+Port Scanning Techniques: (Used by hackers)
+1. Ping Scan - ICMP packets are sent and wait for response 
+2. TCP Half Open - also called: syn scan - a fast scan that requests an Acknowledgment packet from the receiver (the flirt)
+3. TCP Connect - Completes the process TCP Half Open started (full circle)
+4. UDP - Slower than TCP scan, used to send payload to the receiver (DNS Request), (the sweet talker)
+5. Stealth Scanning - Quiet and not obvious, (the peeping tom)
 
 # What is the difference between TCP and UDP?
+The main difference is TCP requires confirmation the packet was received.
+<br>
+UDP does not required confirmation. That's why UDP is used for gaming, streaming, etc. Becaue its faster
+Also: UDP scans are slower
 
 <brk>
 
