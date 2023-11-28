@@ -43,19 +43,19 @@ Also: UDP scans are slower
 
 # List and describe the ports used for the following:
 <br>
-Telnet - TCP Port 23
+Telnet - TCP Port 23 - allows you to connect to a device remotely, but you can see passwords being inputted through this port so it's not used
 <br>
-SSH - TCP Port 22
+SSH - TCP Port 22 - a more secure way to access a device remotely because it is encrypted- ssh stands fore "Secure Shell"
 <br>
-DNS - TCP Port 53
+DNS - UDP Port 53 - but it will also use TCP Port 53 for large data transfers (Domain Name System) When you type in a website name on your Internet Browser, you are utilizing DNS Port 53 to do it, to get to the website.
 <br>
-SMTP - TCP Port 25 / Encrypted form of SMTP uses TLS: TCP Port 587
+SMTP - TCP Port 25 / Encrypted form of SMTP uses TLS: TCP Port 587 - This is used to send mail. Specifically to send. Not to receive. That's what IMAP and POP3 are for. (think of it like going to the post office to receive and read your mail when you utilize POP3, and IMAP allows you to delete an email, and all inboxes will have the email deleted as well.
 <br>
-HTTP- TCP Port 80
+HTTP- TCP Port 80 - hyper text transfer protocol, is what is used inside websites once you established connection using PORT 53 (DNS), what takes place on the site is Port 80 (HTTP is not encrypted) it is a basic plot of land
 <br>
-HTTPS- TCP Port 443
+HTTPS- TCP Port 443 Hyper Text Transfer Protocol Secure is the same as HTTP but it uses encrypted communication, so its a castle with fortifications that has improved over the years the kind of material used (started out with SSL: Secure Socket Layer, to newer servers use TLS: Transport Layer Security)
 <br>
-RDP- TCP Port 3389
+RDP- TCP Port 3389- makes the most sense when trying to understand Ports, because when you connect to this port, you have access to the computer you just established that connected port with, which is a really good direct way of understanding what happens every time you use a port.
 <br>
 Ping- No Port is assigned to a ping: Ping uses ICMP packets and ICMP does not use port numbers (but there is such a thing as a TCP Ping: where instead of a 3-way TCP Handshake, only the first 2 steps are performed, and the delay between is measured)
 <br>
