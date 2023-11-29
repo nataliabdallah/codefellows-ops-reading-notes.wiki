@@ -21,14 +21,15 @@ So 192-(128 + 64 + 0 + 0 + 0 + 0 + 0 + 0).168-(128 + 0 + 32 + 0 + 8 + 0 + 0).1-(
 # How many IP addresses are in the CIDR block 10.0.0.0/24?
 255- 24 means 2⁸. the larger the number the smaller the amount of masks
 # [What Is Network Segmentation and Why It Matters?](https://www.comptia.org/blog/security-awareness-training-network-segmentation)
-
+Network segmentation is where you section off and departmentalize groups in the same network by using firewalls and routers. The reason this is better is because internet can lag if everyone is on the same network, so compartmentalizing for examples every 50 employees will improve performance of their workstations, and also, you'll be able to provide certain tailored experiences for different departments, like marketing can have their own network, and billing can have a more secure set-up for example
 # In your own words, describe network segmentation.
-
+Network segmentation takes an entire group or company, and adds routers and sections off this big lump of people into smaller sections like a house has a bunch of rooms, not just one big room
 # Network segmentation isn’t important as long as the network is using a well configured firewall. Do you agree? Why or why not?
-
+NO, because even if it is secure, it will not run as well due to a limited amount of people on 1 network before you start to see a decrease in performance
 # What is a screened subnet?
-
+It is a sectioned off group where the public can access that network, but cannot enter other parts of the whole big network every other department is in
 # Cameras, ID card scanners, locked doors and biometrics are just a few examples of what type of security?
+Authentication
 <br>
 Videos
 [Classful Subnetting](https://www.professormesser.com/network-plus/n10-008/n10-008-video/classful-subnetting-n10-008/)
