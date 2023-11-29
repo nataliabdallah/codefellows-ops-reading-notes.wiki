@@ -29,7 +29,7 @@ NO, because even if it is secure, it will not run as well due to a limited amoun
 # What is a screened subnet?
 It is a sectioned off group where the public can access that network, but cannot enter other parts of the whole big network every other department is in
 # Cameras, ID card scanners, locked doors and biometrics are just a few examples of what type of security?
-Authentication
+Authorization
 <br>
 Videos
 [Classful Subnetting](https://www.professormesser.com/network-plus/n10-008/n10-008-video/classful-subnetting-n10-008/)
