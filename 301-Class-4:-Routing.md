@@ -16,7 +16,7 @@ The Bridged Adapter Mode
 
 
 <br>
-![image](https://github.com/nataliabdallah/codefellows-ops-reading-notes/assets/143548087/aed6af8e-1e3c-44af-870a-cf465308dd6f)
+
 
 Videos
 [Network Topologies](https://www.professormesser.com/network-plus/n10-008/n10-008-video/network-topologies-5/)
