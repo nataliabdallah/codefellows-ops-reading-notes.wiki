@@ -12,9 +12,9 @@ Reading
 2. connect data between major companies
 3. the big company can give access to data to everyone as if the data was physically there, but more securely
 # Explain the difference between the three types of VPNs.
-1. 
-2. 
-3.
+1. Remote Access VPNs- temporary access set-up location, for example access company's data at home
+2. Intranet based site-to-site: is more than one LAN Local Area Network connected with each-other to form WAN, Wide Area Network
+3. Extranet based site-to-site: More than one WAN to connect to another WAN which usually is a different company alothgether
 
 <br>
 Videos
