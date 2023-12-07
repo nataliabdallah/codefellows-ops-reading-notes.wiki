@@ -8,8 +8,8 @@ A SPAN can do more than just listen in, it can decide certain pieces of the conv
 <br>
 the downside to span port is it can be hacked, but a tap cannot. 
 <br>A TAP also does not require a switch port to monitor it. Very low maintenance.
-<iframe width="560" height="315" src="https://www.youtube.com/embed/r3-PBfmFMqA?si=kTAaZ5c0WNewnbNt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-# What types of network devices can support network traffic mirroring?
+[
+](https://youtu.be/r3-PBfmFMqA?si=8wvD_j_lfeKnfnVx)# What types of network devices can support network traffic mirroring?
 
 # How can network traffic mirroring be used for network security?
 
