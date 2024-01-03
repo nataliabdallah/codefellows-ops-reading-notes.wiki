@@ -2,7 +2,12 @@ Reading
 [The Ultimate Guide to SOC 2 Compliance](https://www.vendr.com/blog/soc-2-compliance-guide)
 
 # How would you convince your future company to pursue SOC2 compliance?
+As the world of technology rapidly advances you have 2 options, hide and continue to do things in an archaic form by using pigeons to relay information back and forth, or option 2, you can get ahead of the game by starting off implementing an action plan and procedures to ensure the security of your assets and data. SOC2 is a good start.
 # What are the five SOC2 Trust Principles?
+
+![](https://assets-global.website-files.com/62eaa77c92c2c1d0609047ee/6320878bef22e2589bbca0e8_SOC-2-Trust-Service-Principles-Blissfully%402x.png)
+
+1. 
 # How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?
 #Additional Materials
 
