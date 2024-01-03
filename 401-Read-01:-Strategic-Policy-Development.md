@@ -11,7 +11,7 @@ As the world of technology rapidly advances you have 2 options, hide and continu
 2. Confidentiality
 3. Availability 
 4. Integrity
-5. 
+5. Privacy
 
 
 # How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?
