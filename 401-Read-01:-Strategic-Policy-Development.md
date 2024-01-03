@@ -16,6 +16,14 @@ As the world of technology rapidly advances you have 2 options, hide and continu
 
 # How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?
 
+Start out with the 
+WHAT you will do
+<br>
+HOW you will do it
+<br>
+And show PROOF of it to show you can be trusted
+
+
 ![](https://assets-global.website-files.com/62eaa77c92c2c1d0609047ee/6320878c72b67644b92d8d7c_documentation-framework-guide.png)
 <br>
 
