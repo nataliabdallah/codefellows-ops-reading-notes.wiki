@@ -7,6 +7,12 @@ As the world of technology rapidly advances you have 2 options, hide and continu
 
 ![](https://assets-global.website-files.com/62eaa77c92c2c1d0609047ee/6320878bef22e2589bbca0e8_SOC-2-Trust-Service-Principles-Blissfully%402x.png)
 
+1. Security
+2. Confidentiality
+3. Availability 
+4. Integrity
+5. 
+
 
 # How would your explain the three levels of the SOC2 pyramid in an analogy your friends or former colleagues would understand?
 
