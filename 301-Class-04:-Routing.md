@@ -1,4 +1,4 @@
-
+[102 OPS](https://github.com/codefellows/seattle-ops-102d10) | [Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/301-Class-03:-Network-Segmentation) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/301-Class-05:-VPN-Tunnel)
 
 Reading
 [VirtualBox Network Settings Guide](https://www.nakivo.com/blog/virtualbox-network-setting-guide/)
