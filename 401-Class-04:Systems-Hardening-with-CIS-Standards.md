@@ -24,6 +24,10 @@ There 7 core categories of CIS Benchmarks:
 
 7. Multi-function print device benchmarks 
 
+# How would you convince your manager that applying CIS Benchmarks could fast-track your organization’s compliance?
+
+The world of security your assets is becoming so overwhelming most companies will lose their business due to not being able to keep up. CIS Benchmarks is managed by IBM. It's not only cheap, it's also a money maker in the long run. Imagine all the time you lose trying to implement best practices all on your own, when CIS Benchmarks is lightyears ahead of you! 
+
 # Additional Resources
 The below resources are not a part of this reading assignment but will enrich your understanding of the topic.
 
