@@ -1,3 +1,5 @@
+[102 OPS](https://github.com/codefellows/seattle-ops-102d10) | [Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/301-Class-10:-VPC) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/301-Class-12:-Domain-Controller)
+
 Reading
 # [What’s the Difference Between Windows and Windows Server?](https://www.howtogeek.com/404763/whats-the-difference-between-windows-and-windows-server/)
 - Windows is what everyone uses, vs windows server, is the behind the scenes manager that makes sure all the computers in a company are working in unison and efficiently, having access to the central data base.
