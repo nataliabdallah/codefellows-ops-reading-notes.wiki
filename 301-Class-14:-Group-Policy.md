@@ -1,3 +1,5 @@
+[102 OPS](https://github.com/codefellows/seattle-ops-102d10) | [Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/301-Class-13:-Active-Directory) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Prep-Your-Mindset)
+
 Reading
 # [What is Group Policy and What Role Does It Play in Data Security](https://www.lepide.com/blog/what-is-group-policy-gpo-and-what-role-does-it-play-in-data-security/)
 - A feature on Active Directory used to control a group of users to manage, configure operating systems and change settings for the group.
