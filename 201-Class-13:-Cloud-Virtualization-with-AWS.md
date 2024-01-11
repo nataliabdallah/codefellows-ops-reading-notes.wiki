@@ -1,5 +1,4 @@
-[102 OPS](https://github.com/codefellows/seattle-ops-102d10) | [Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/201-Class-11:-Data-Restoration,-Startup-Repair,-and-Secure-Disposal) | [→]
-(https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/201-Class-13:-Cloud-Virtualization-with-AWS)
+[102 OPS](https://github.com/codefellows/seattle-ops-102d10) | [Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/102-reading-notes/wiki/201-Class-11:-Data-Restoration,-Startup-Repair,-and-Secure-Disposal) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/201-Class-13:-Cloud-Virtualization-with-AWS)
 
 [Importance of Virtualization in the Amazon EC2 Cloud](https://www.joe0.com/2017/06/11/importance-of-virtualization-in-the-amazon-ec2-cloud/) {:target="_blank"}
 
