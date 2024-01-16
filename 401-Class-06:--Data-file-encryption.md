@@ -1,4 +1,4 @@
-[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-04:Systems-Hardening-with-CIS-Standards) | [→]()
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-04:Systems-Hardening-with-CIS-Standards) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-07:-Protecting-Data-at-Rest-with-Device-Encryption)
 
 
 
