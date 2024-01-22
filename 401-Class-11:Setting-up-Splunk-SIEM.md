@@ -1,5 +1,4 @@
-
-
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←]() | [→]()
 Reading
 [Is Cybersecurity Automation the Future?](https://www.forbes.com/sites/forbestechcouncil/2019/08/20/is-cybersecurity-automation-the-future/#4cd22ea4589c)
 
