@@ -20,3 +20,5 @@ SIEM stands for Security Information and Event Management- it offers the ability
 # How does the typical SOC team structure resemble the structure of an IT Help Desk.
 
 The SOC team structure has a hierarchy of escalating a situation, just like IT Help Desk. They both start with identifying the situation, and go deeper as you escalate the situation further.
+
+Everything is documented in an organized fashion, so the next level can see clearly what the situation is and how to fix it, and then how to implement better security after the incident is handled so it doesn't happen again.
