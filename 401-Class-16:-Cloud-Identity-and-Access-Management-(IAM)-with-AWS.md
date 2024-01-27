@@ -15,3 +15,6 @@ Reading
 
 
 # What are two of the AWS Governance practices that could have prevented such attack?
+<img width="787" alt="Screenshot 2024-01-26 at 11 30 53 PM" src="https://github.com/nataliabdallah/codefellows-ops-reading-notes/assets/143548087/340e7321-f0bc-474a-b82a-3f48bf4f5cc2">
+
+<img width="795" alt="Screenshot 2024-01-26 at 11 31 54 PM" src="https://github.com/nataliabdallah/codefellows-ops-reading-notes/assets/143548087/3db6e7ff-0e97-4888-b1c8-24b39c2a9c06">
