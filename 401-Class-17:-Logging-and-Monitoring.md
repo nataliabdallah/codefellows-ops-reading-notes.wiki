@@ -5,6 +5,11 @@ Reading
 
 # Explain CloudWatch Events to a non-technical friend.
 
+CloudWatch is a real-time monitoring services for all of AWS services offered. Meaning, it is basically like hiring someone to give you a play by play of everything that goes on in your kid's life, kind of like Sinbad was to The First Kid.
+
 # What do CloudWatch Logs helps us achieve?
 
+CloudWatch Logs help to be able to see whether your stuff is safe or not, from bad actors because you will be able to see everything that goes on, and you will also have the ability to organize accordingly, say you find out the is a more efficient way of doing things, now you can access that with the information and statistics you have at hand.
+
 # What capabilities does CloudWatch Anomaly detection have?
+
