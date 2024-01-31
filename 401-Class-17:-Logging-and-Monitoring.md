@@ -13,3 +13,5 @@ CloudWatch Logs help to be able to see whether your stuff is safe or not, from b
 
 # What capabilities does CloudWatch Anomaly detection have?
 
+CloudWatch Anomaly detection learns from the prior data to formulate a baseline, and detect anomalies, so when something is out of the ordinary, it alerts you, kind of like a child does as they learn what they should be alerting you and when they shouldn't.
+
