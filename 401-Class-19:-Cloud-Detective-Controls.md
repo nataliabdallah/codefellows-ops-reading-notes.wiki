@@ -8,7 +8,7 @@ Videos
 [AWS re:Inforce 2019: Threat Detection on AWS: An Introduction to Amazon GuardDuty (FND216)](https://www.youtube.com/watch?v=czsuZXQvD8E&ab_channel=AmazonWebServices)
 
 # What are some of the IoCs that GuardDuty can detect?
-Indicators of Compromise (IoCs)- 
+Indicators of Compromise (IoCs)- unusual resources launched, port scan performed, resource permissions discovery, bitcoin activity, etc
 # What are some of the data sources which GuardDuty can use?
 VPC flow Logs, Clout Trail Events, and DNS Logs
 # How does GuardDuty use access behavior to spot potential malicious activity?
