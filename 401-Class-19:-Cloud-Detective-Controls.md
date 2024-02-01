@@ -1,3 +1,4 @@
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-17:-Cloud-Network-Security) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-18:-Logging-and-Monitoring)
 
 Reading
 [What is Amazon GuardDuty?](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html)
