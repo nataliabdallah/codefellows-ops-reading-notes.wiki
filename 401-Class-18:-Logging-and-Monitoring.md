@@ -1,4 +1,4 @@
-[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-17:-Cloud-Network-Security) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-18:-Logging-and-Monitoring)
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-17:-Cloud-Network-Security) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-19:-Cloud-Detective-Controls)
 
 Reading
 [Introduction to AWS CloudWatch](https://www.citrusconsulting.com/introduction-to-aws-cloudwatch/)
