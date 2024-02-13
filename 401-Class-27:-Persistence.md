@@ -12,6 +12,8 @@ hades
 # What are the four main components needed to pull off an attack using PS Empire?
 1. server-side component that listens for incoming connections from agents. 
 2. use [Empire](https://github.com/EmpireProject/Empire) to control an agent planted on the compromised host and forward the attack. 
-3. Further development removed the necessity of powershell.exe on the infected machine.(modules allow for various actions, such as privilege escalation, lateral movement, persistence establishment, data exfiltration, and reconnaissance. )
+3. Further development removed the necessity of powershell.exe on the infected machine.(modules allow for various actions, such as privilege escalation, lateral movement, persistence establishment, data exfiltration, and reconnaissance.
+
 4.command and control infrastructure set up by the attacker to control compromised systems and exfiltrate data. # Bookmark and Review
-[Hacking with Empire – PowerShell Post-Exploitation Agent](https://www.hackingarticles.in/hacking-with-empire-powershell-post-exploitation-agent/)
+
+#[Hacking with Empire – PowerShell Post-Exploitation Agent](https://www.hackingarticles.in/hacking-with-empire-powershell-post-exploitation-agent/)
