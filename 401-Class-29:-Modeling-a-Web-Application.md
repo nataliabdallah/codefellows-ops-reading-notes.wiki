@@ -6,7 +6,7 @@ Reading
 [A Beginners Guide To The STRIDE Security Threat Model](https://www.ockam.io/learn/blog/introduction_to_STRIDE_security_model)
 
 # Explain threat modeling using real-world non-technical examples.
-- Threat Modeling seeks out vulnerabilities and re-creates or creates scenarios to train for when the real attack happens. If done right, it will be like every other Monday when there is an attack, and there will be less attacks, because you are playing devil's advocate and can beat any bad actor to the punch.
+- Threat Modeling seeks out vulnerabilities and re-creates or creates scenarios to train for when the real attack happens. If done right, it will be like any other Monday when there is an attack, and there will be less attacks, because you are playing devil's advocate and can beat any bad actor to the punch.
 # What are the four questions that can help us organize threat modeling?
 1. What are we working on?
 2. What can go wrong?
