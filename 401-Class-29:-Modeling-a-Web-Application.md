@@ -1,4 +1,4 @@
-[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-28:-Log-Clearing) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-29:-Modeling-a-Web-Application)
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-28:-Log-Clearing) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-31:-Malware-Detection-with-YARA-Rules)
 
 Reading
 [Application Threat Modeling](https://owasp.org/www-community/Application_Threat_Modeling)
