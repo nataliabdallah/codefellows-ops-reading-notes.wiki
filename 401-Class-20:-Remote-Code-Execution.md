@@ -1,4 +1,4 @@
-[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-19:-Cloud-Detective-Controls) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-20:-Remote-Code-Execution)
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-19:-Cloud-Detective-Controls) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-27:-Persistence)
 
 Reading
 [Cyber Threat Analyst: Key Job Skills and Expected Salary](https://www.toolbox.com/security/vulnerability-management/articles/cyber-threat-analyst-key-jobs-and-salary/)
