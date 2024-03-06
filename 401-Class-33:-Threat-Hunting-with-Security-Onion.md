@@ -1,4 +1,4 @@
-[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-31:-Malware-Detection-with-YARA-Rules) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-33:-Threat-Hunting-with-Security-Onion)
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-32:-Malware-Traffic-Analysis-with-Wireshark) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-33:-Threat-Hunting-with-Security-Onion)
 
 Reading/Video
 [What Is Threat Hunting and Why Is It so Important? – Video Blog](https://www.activecountermeasures.com/what-is-threat-hunting-and-why-is-it-so-important-video-blog/)
