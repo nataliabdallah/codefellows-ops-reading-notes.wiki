@@ -1,3 +1,4 @@
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-39:-SQLi-with-Burp-Suite,-WebGoat) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-42:-Pass-the-Hash-with-Mimikatz)
 
 Reading
 [What is Mimikatz?](https://www.varonis.com/blog/what-is-mimikatz/)
