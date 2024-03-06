@@ -1,4 +1,4 @@
-[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-32:-Malware-Traffic-Analysis-with-Wireshark) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-34:-Forensics-Investigation-with-Autopsy)
+[Home](https://github.com/nataliabdallah/102-reading-notes/wiki) | [README.md](https://github.com/nataliabdallah/102-reading-notes#readme) | [Portfolio](https://github.com/nataliabdallah) | [←](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-33:-Threat-Hunting-with-Security-Onion) | [→](https://github.com/nataliabdallah/codefellows-ops-reading-notes/wiki/401-Class-34:-Forensics-Investigation-with-Autopsy)
 
 Reading
 [What is Computer Forensics?](https://www.wgu.edu/blog/computer-forensics2004.html)
